@@ -10,6 +10,9 @@ Some news stings: a client cancels, a payment bounces, a deadline was missed, a 
 5. **Offer a choice.** "I can draft a reply, or we can wait until tomorrow. Which feels better?"
 6. **Separate the news from their worth.** "This is a setback, not a verdict on you or your business."
 
+## When something is about to start
+If the news affects the very next call or client, tell them now, in five short lines or fewer: a soft opening, the plan, the problem once, one line they can say, and one choice. Leave out everything else (other emails, extra options, a second draft). It can wait until they're done.
+
 ## Example
 > One small update, and there's an easy plan: move Friday's two candle orders to Monday. I have a kind note ready for both customers.
 > The wax delivery is running three days late.

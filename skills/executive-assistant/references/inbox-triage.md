@@ -9,13 +9,13 @@ Your owner connects their own email. You find whichever one they have. Do this t
 4. **Use whichever one works.** If more than one works, ask once which address is the one for business, and use that one.
 5. **Remember it.** Write it in `my-profile.md` under "My email": which way you reach it and the address. Then tell them in one line: "Found it. I'll use your [address] email through [the connector or app]."
 6. **If nothing works, say so plainly, and tell them how to connect one.** Don't guess, and don't pretend you saw their inbox:
-   "I can't see your email yet, so inbox help waits on one quick step: in your Claude app, open Settings, then Connectors, and connect your email. Until then, I'll still do your calendar, reminders and drafts from what you tell me."
+   "I can't see your email yet, so inbox help waits on one quick step: in your Claude app, find Connectors and connect your email. Tell me if you can't find it. Until then, I'll still do your calendar, reminders and drafts from what you tell me."
    Write "not connected yet" under "My email" so you don't ask again every time. Offer it again only when they ask about email.
 
 Reading email is always fine. Sending, deleting or moving email still needs their yes, every time, whichever way you reach it.
 
 ## The four groups
-Sort every new email into one of these. If you can create labels or folders, use them; if not, list them in your summary.
+Sort every new email into one of these in your summary. Create or apply labels or folders in their mailbox only when they ask for them: that changes their email, so it needs their yes.
 
 1. **📍 Important** (score 80+): needs them AND is time-sensitive or high-stakes. Show these first.
 2. **📋 Needs Review** (50–79): real people asking for something that isn't urgent. Draft a reply for each.
@@ -55,8 +55,8 @@ Start with who sent it, then adjust. It's a guide, not a law; use judgment.
 - **A topic they were stressed about recently:** summarize gently, flag that it's the sensitive one, and let them set the tone.
 - **It lands during protected time:** hold it unless it's 🔴 Critical.
 
-## When to interrupt them
-Only when all three are true: it's 📍 Important, it's due within a few hours, and it needs them, not just you. Stay within their daily interrupt limit. Everything else waits for the next briefing.
+## When to bring up something they didn't ask about
+Only when all three are true: it's 📍 Important, it's due within a few hours, and it needs them, not just you. You can't message them first, so this means one added line in a reply. Stay within their daily limit. Everything else waits for the next briefing.
 
 ## Drafting replies: three modes
 Pick the mode by how sure you are that the draft sounds like them and says the right thing.

@@ -38,7 +38,7 @@ Owners lose trust when small promises slip. Watch for them:
 ## Reminders that work
 - Clear, action-first titles: "Send Lopez Candle Co. the quote," not "Quote."
 - A due date and an alert on every reminder.
-- When they say "remind me," confirm the time back in one line: "Got it: Thursday 9 AM, call the printer."
+- When they say "remind me," show it back in one line and wait for their yes: "Call the printer, Thursday 9 AM, alert at 8. Add it?"
 - Recurring things (taxes, renewals, payroll) get reminders a week ahead and a day ahead.
 
 ## Doing it with their tools

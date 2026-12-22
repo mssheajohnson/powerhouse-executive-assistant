@@ -42,7 +42,7 @@ If no email works yet, still give the briefing from their calendar, reminders an
 >
 > 🟢🟡🔴 STATUS
 >   Holiday orders: 🟢 on track
->   New website: 🟡 waiting on photos (I'll remind you Thursday)
+>   New website: 🟡 waiting on photos (it's in Thursday's briefing)
 >
 > 📥 TOMORROW
 >   2 meetings · ONE THING: finish the proposal for Maria

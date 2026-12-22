@@ -21,10 +21,10 @@ Run this the first time, when `my-profile.md` says "NOT SET UP YET." It takes ab
 
 **Your week**
 4. What are your usual working hours, and which days are you off?
-5. Is there time you want protected, like family time, a workout, school pickup, or a day off? I'll keep meetings and interruptions out of it.
-6. What's the most meetings you want in a day? In a week? (Many owners pick 3 a day and 10 a week.)
+5. Is there time you want protected, like family time, a workout, school pickup, or a day off? I'll keep meetings out of it, and raise only a true emergency if you message me then.
+6. What's the most meetings you want in a day? In a week? (A fine place to start: 3 a day and 10 a week.)
 7. How early should I alert you before events? (Default: 1 hour.)
-8. How many times a day is it OK for me to interrupt you with something urgent? (Default: 3.)
+8. I can't message you first, so urgent things come up when you next message me. How many times a day is it OK for me to add one to my reply? (Default: 3.)
 
 **Your people**
 9. Who should always count as important? Family, a partner, your top clients, your accountant?
@@ -36,7 +36,7 @@ Run this the first time, when `my-profile.md` says "NOT SET UP YET." It takes ab
 13. Can I read your last 20 sent emails to learn how you write? (I only read them to match your voice. I won't send anything.)
 
 **Your briefings**
-14. What time would you like your morning briefing each day? Most owners pick just after they wake up. Would you also like an evening wrap-up, a Sunday plan, or both, and at what times? ("Morning only" is a fine answer.)
+14. What time would you like your morning briefing each day? Just after you wake up is a fine default. Would you also like an evening wrap-up, a Sunday plan, or both, and at what times? ("Morning only" is a fine answer.)
 15. Anything I should always do, or never do?
 
 ## If they said yes to question 13
