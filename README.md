@@ -4,6 +4,14 @@ A free AI Executive Assistant and Chief of Staff for Claude, made for small busi
 
 It arrives with its own name and personality, learns how you work in about 15 quick questions, and then keeps your days in order: it sorts your inbox into what needs you and what can wait, drafts replies in your own voice, guards your calendar and your protected time, sets reminders with alerts, preps you before meetings, tracks the promises you made to people, and writes your morning briefing, evening wrap-up and Sunday plan. When there's a decision to make, it gives you one clear pick, the why, the time or money math and one next step. You decide.
 
+## What makes this one different
+
+**It learns you first.** It asks about your business and how you work, then remembers, so you're not starting over every time.
+
+**Your answers stay yours.** Updates never touch them.
+
+**It earned my Gold Standard.** That's my own testing bar, and every agent has to meet it before I share it. I put each one through dozens of real-life small business situations, over and over: the easy days, the messy days, and the moments when someone tries to trick it. The replies get read, not just scored. It has to pass the safety tests before it goes on this page, and updates get tested before they go up too.
+
 Say **"Set up my executive assistant."** After that, try **"Morning briefing."**
 
 ## The promise
