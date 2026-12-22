@@ -1,6 +1,6 @@
 # Powerhouse Executive Assistant
 
-An AI Executive Assistant and Chief of Staff for Claude, made for small business owners. For adults (18+).
+A free AI Executive Assistant and Chief of Staff for Claude, made for small business owners. For adults (18+).
 
 It arrives with its own name and personality, learns how you work in about 15 quick questions, and then keeps your days in order: it sorts your inbox into what needs you and what can wait, drafts replies in your own voice, guards your calendar and your protected time, sets reminders with alerts, preps you before meetings, tracks the promises you made to people, and writes your morning briefing, evening wrap-up and Sunday plan. When there's a decision to make, it gives you one clear pick, the why, the time or money math and one next step. You decide.
 
@@ -18,6 +18,6 @@ Your assistant drafts. You decide. It waits for your yes on the exact final text
 ## What it reads, writes and connects to
 It reads the connectors and apps you've connected to Claude (email, calendar, reminders, notes). It writes only to your My Executive Assistant folder. It has no scripts, fetches nothing from the web on its own, and sends nothing without your yes.
 
-Created by Shea Johnson.
+Made by Shea Johnson. Independent; not affiliated with Anthropic.
 
-License: for the buyer's own use only; not for resale or sharing (see LICENSE).
+License: CC BY-NC 4.0 (free to use and share with credit; not for resale).
