@@ -8,6 +8,9 @@ Your assistant keeps this file up to date. You can read or edit it any time. Any
 ## Promises I made to people
 - (Who, what, by when. Your assistant reminds you before it's due.)
 
+## Money I've spent for you
+- (Date, what, who, total, how it was paid, order number. Used to stay inside your monthly limit.)
+
 ## Recent wins
 - (Kept about 60 days, so there's proof of what works.)
 

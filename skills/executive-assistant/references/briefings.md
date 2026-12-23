@@ -12,7 +12,7 @@ If no email works yet, still give the briefing from their calendar, reminders an
 >
 > ⏰ NEEDS YOU FIRST (max 3)
 > 1. Lopez Candle Co. wants holiday order prices by noon. Want me to draft the reply?
-> 2. Insurance renews Friday. One click, link in your email.
+> 2. Insurance renews Friday. Want me to renew it on their site?
 >
 > 📋 TODAY
 >   10:00 Call with Maria (Zoom link in the invite)

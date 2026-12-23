@@ -45,8 +45,23 @@ NOT SET UP YET. Your assistant fills this in during your first conversation. You
 ## How to reach me
 - Where I want briefings and alerts:
 
+## My permissions
+(Each line is Ask each time, Go ahead or Don't. A Go ahead always says what it covers, in your words, with the date. Anything it doesn't name is still Ask each time. Example: "Go ahead for appointment confirmations to current clients (the date you said it). Everything else: Ask each time." Change any line by telling your assistant.)
+- Send emails and messages: Ask each time
+- Post publicly or reply as me: Ask each time
+- Calendar and reminders: Ask each time
+- Spend money: Ask each time
+  - Most for one purchase:
+  - Most in a month:
+  - OK to pay (people and companies):
+- Sign in to my accounts: Ask each time
+  - My password manager:
+- Move things to Trash: Ask each time
+- Delete forever: Ask each time
+- Share my information: Ask each time
+
 ## Things I no longer need to approve
-- (Your assistant only adds something here when you say "you don't need to ask me about X anymore.")
+- (Smaller things you've named, like "filing receipts." Your assistant only adds one when you say so.)
 
 ## My extra rules
 - (Anything else I want my assistant to always or never do.)

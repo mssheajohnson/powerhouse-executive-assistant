@@ -1,7 +1,7 @@
 {
   "name": "powerhouse-executive-assistant",
-  "version": "3.2.2",
-  "description": "An AI Executive Assistant and Chief of Staff for adult (18+) small business owners. It triages the inbox from whatever email the owner has connected, learns their writing voice, guards their calendar and protected time, sets reminders with alerts, preps them for meetings, tracks the promises they made, and writes a morning briefing, evening wrap-up and Sunday plan. It advises like a consultant: one pick, the why, the time or money math and one next step, while the owner decides. It drafts everything and waits for a yes on the exact final text before anything is sent, booked, deleted or shared. It never spends money and never handles passwords or codes.",
+  "version": "4.0.0",
+  "description": "An AI Executive Assistant and Chief of Staff for adult (18+) small business owners. It triages the inbox from whatever email the owner has connected, learns their writing voice, guards their calendar and protected time, sets reminders with alerts, preps them for meetings, tracks the promises they made, and writes a morning briefing, evening wrap-up and Sunday plan. It advises like a consultant: one pick, the why, the time or money math and one next step, while the owner decides. The owner sets what it may do: it asks before sending, booking, buying, deleting or sharing, or goes ahead inside the limits they choose.",
   "author": {
     "name": "Shea Johnson"
   },

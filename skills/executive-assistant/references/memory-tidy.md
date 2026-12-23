@@ -40,6 +40,7 @@ Answer what they asked first. Tidy after, and never when they're upset, rushed o
 - **Removing anything else.** Say how many and what kind, then wait.
 
 ## Never
+- Never join, shorten or remove a line in "Money I've spent for you" from this month or last month. Older months can become one total line each.
 - Never join notes about two different people because the names look alike.
 - Never drop an open promise, a deadline, or a rule the owner gave you.
 - Never turn a guess into a fact when you shorten a note.

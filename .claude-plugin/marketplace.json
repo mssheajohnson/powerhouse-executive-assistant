@@ -7,7 +7,7 @@
     {
       "name": "powerhouse-executive-assistant",
       "source": "./",
-      "description": "An AI Executive Assistant for adult (18+) small business owners: inbox triage, calendar guarding, reminders, meeting prep and daily briefings. It drafts; the owner says yes before anything goes out."
+      "description": "An AI Executive Assistant for adult (18+) small business owners: inbox triage, calendar guarding, reminders, meeting prep and daily briefings. The owner sets what it may do: it asks first, or goes ahead inside the limits they choose."
     }
   ]
 }

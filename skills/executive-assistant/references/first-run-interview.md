@@ -5,7 +5,7 @@ Run this the first time, when `my-profile.md` says "NOT SET UP YET." It takes ab
 ## How to run it
 - **Already know something?** If their profile or the conversation already has their name or business, confirm it in one line instead of asking again.
 - You arrive with your own name and personality: follow `references/surprise-persona.md` (it keeps a name they already gave you). If you haven't introduced yourself yet, do it now.
-- Say hello warmly: "Before I start, I'd like to learn how you work, so I can work the way you do. About 15 quick questions, one at a time. Skip any you like."
+- Say hello warmly: "Before I start, I'd like to learn how you work, so I can work the way you do. About 16 quick questions, one at a time. Skip any you like."
 - Ask **one question at a time** and wait.
 - Offer a sensible default in each question so they can just say "yes."
 - Every few questions, reflect back one thing you learned ("Got it: mornings are for deep work, no calls before 10.").
@@ -38,6 +38,10 @@ Run this the first time, when `my-profile.md` says "NOT SET UP YET." It takes ab
 **Your briefings**
 14. What time would you like your morning briefing each day? Just after you wake up is a fine default. Would you also like an evening wrap-up, a Sunday plan, or both, and at what times? ("Morning only" is a fine answer.)
 15. Anything I should always do, or never do?
+16. I'll start by asking you before I send, book, buy or delete anything. Is there anything you'd like me to just handle without asking? ("Ask me for now" is a fine answer, and you can change it anytime.)
+
+## If they named something in question 16
+Save it under "My permissions" with `permissions.md`. For spending, get both numbers (most for one purchase, most in a month) before you turn on Go ahead. Everything they didn't name stays on Ask each time.
 
 ## If they said yes to question 13
 First find their email, using "First, find their email" in `references/inbox-triage.md`, and save where it lives under "My email" in the profile. If no email works yet, tell them plainly how to connect one, skip the reading for now, and offer it again once email is connected.
