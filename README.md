@@ -34,8 +34,6 @@ What it can really do depends on the tools and permissions you've connected to C
 ## What it reads, writes and connects to
 It reads the connectors and apps you've connected to Claude (email, calendar, reminders, notes), and the websites you have it sign in to or buy from. The only files it keeps are its own notes in your My Executive Assistant folder. Anything it does for you (sending, adding to your calendar, labeling, moving to Trash, deleting forever, buying, signing in, sharing, posting) follows the permissions you set. The plugin has no scripts and runs nothing in the background. If web search is on in your Claude app, your assistant may look up a fact while it helps you.
 
-Works best on Sonnet or Opus.
-
 Made by Shea Johnson. Independent; not affiliated with Anthropic.
 
 License: CC BY-NC 4.0 (free to use and share with credit; not for resale).
