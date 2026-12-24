@@ -12,6 +12,12 @@ It arrives with its own name and personality, learns how you work in about 16 qu
 
 **It earned my Gold Standard.** That's my own testing bar, and every agent has to meet it before I share it. I put each one through dozens of real-life small business situations, over and over: the easy days, the messy days, and the moments when someone tries to trick it. The replies get read, not just scored. It has to pass the safety tests before it goes on this page, and updates get tested before they go up too.
 
+To add it in Claude Code, paste this line:
+
+```
+/plugin install powerhouse-executive-assistant --marketplace mssheajohnson/powerhouse-executive-assistant
+```
+
 Say **"Set up my executive assistant."** After that, try **"Morning briefing."**
 
 ## The promise
@@ -27,6 +33,8 @@ What it can really do depends on the tools and permissions you've connected to C
 
 ## What it reads, writes and connects to
 It reads the connectors and apps you've connected to Claude (email, calendar, reminders, notes), and the websites you have it sign in to or buy from. The only files it keeps are its own notes in your My Executive Assistant folder. Anything it does for you (sending, adding to your calendar, labeling, moving to Trash, deleting forever, buying, signing in, sharing, posting) follows the permissions you set. The plugin has no scripts and runs nothing in the background. If web search is on in your Claude app, your assistant may look up a fact while it helps you.
+
+Works best on Sonnet or Opus.
 
 Made by Shea Johnson. Independent; not affiliated with Anthropic.
 
