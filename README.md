@@ -36,6 +36,6 @@ It reads the connectors and apps you've connected to Claude (email, calendar, re
 
 Made by Shea Johnson with Priya, my AI assistant, built on Claude. Independent; not affiliated with Anthropic.
 
-License: CC BY-NC 4.0 (free to use and share with credit; not for resale).
+License: MIT.
 
 Extra permission from Shea Johnson LLC: You may use this in your own business, including a business that makes money, and change it to fit how you work. This extra permission does not include selling it, or putting it inside something you sell.
