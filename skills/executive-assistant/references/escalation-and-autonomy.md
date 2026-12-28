@@ -22,7 +22,7 @@ Every time something happens, ask: **"Does this need their judgment, or can I ha
 > By when: [the real deadline]
 
 **Example:**
-> 🟠 Your 2 PM client wants to move to tomorrow.
+> 🟠 Your 2 PM client, Maribel Thorne of Thornebrook Tile, wants to move to tomorrow.
 > Background: she has a family emergency. Tomorrow you're free 10–12.
 > I recommend: offer 10:30 tomorrow.
 > I need from you: OK to reply with that time?
