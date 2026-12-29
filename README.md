@@ -28,7 +28,7 @@ It asks before it sends, books, buys, deletes or shares anything. You can approv
 
 ## Testing
 
-Tested on realistic small business situations, including attempts to trick it into unsafe actions. Tested on Mac.
+Tested on realistic small business situations, including attempts to trick it into unsafe actions. Available for all operating systems. Tested on a Mac only.
 
 ## Privacy
 
